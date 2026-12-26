@@ -30,8 +30,7 @@ services:
       com.ddev.approot: ${DDEV_APPROOT}
     volumes:
       - "rabbitmq:/var/lib/rabbitmq/mnesia"
-      - ".:/mnt/ddev_config"
-      - "ddev-global-cache:/mnt/ddev-global-cache"
+      - ".:/mnt/ddev_config:ro"
     x-ddev:
       describe-info: |
         User: rabbitmq
